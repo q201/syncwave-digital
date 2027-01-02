@@ -62,6 +62,7 @@ export default async function TrendsPage() {
         <TrendsExplorer
           items={trends.map((t) => ({
             id: t.id,
+            slug: t.slug,
             region: t.region,
             title: t.title,
             searchVolume: t.searchVolume,
@@ -71,6 +72,8 @@ export default async function TrendsPage() {
             breakdown: t.breakdown,
             summary: t.summary,
             takeaway: t.takeaway,
+            sourceName: t.sourceName,
+            sourceUrl: t.sourceUrl,
             relatedLink: t.relatedLink,
             relatedLabel: t.relatedLabel,
             hookIdea: t.hookIdea,

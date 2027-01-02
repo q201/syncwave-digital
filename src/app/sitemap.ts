@@ -34,7 +34,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   try {
-    const [services, posts, categories, products, productCategories] = await Promise.all([
+    const [services, posts, categories, products, productCategories, trends] = await Promise.all([
       prisma.service.findMany({ select: { id: true, updatedAt: true } }),
       prisma.blogPost.findMany({
         where: { published: true },
@@ -46,6 +46,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         select: { slug: true, updatedAt: true },
       }),
       prisma.digitalProductCategory.findMany({ select: { slug: true, updatedAt: true } }),
+      prisma.trendItem.findMany({ select: { id: true, slug: true, updatedAt: true } }),
     ]);
 
     const serviceRoutes: MetadataRoute.Sitemap = services.map((s) => ({
@@ -83,6 +84,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.85,
     }));
 
+    const trendRoutes: MetadataRoute.Sitemap = trends.map((t) => ({
+      url: `${BASE_URL}/trends/${t.slug || t.id}`,
+      lastModified: t.updatedAt,
+      changeFrequency: 'daily',
+      priority: 0.75,
+    }));
+
     return [
       ...staticRoutes,
       ...serviceRoutes,
@@ -90,6 +98,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ...postRoutes,
       ...productCategoryRoutes,
       ...productRoutes,
+      ...trendRoutes,
     ];
   } catch {
     return staticRoutes;

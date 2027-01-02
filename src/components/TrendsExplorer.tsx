@@ -5,6 +5,7 @@ import { useMemo, useState } from 'react';
 
 export interface PublicTrendItem {
   id: string;
+  slug: string | null;
   region: string;
   title: string;
   searchVolume: string;
@@ -14,6 +15,8 @@ export interface PublicTrendItem {
   breakdown: string[];
   summary: string | null;
   takeaway: string | null;
+  sourceName: string | null;
+  sourceUrl: string | null;
   relatedLink: string | null;
   relatedLabel: string | null;
   hookIdea: string | null;
@@ -195,7 +198,12 @@ export function TrendsExplorer({ items }: { items: PublicTrendItem[] }) {
                   color: 'var(--color-text)',
                 }}
               >
-                {item.title}
+                <Link
+                  href={`/trends/${item.slug || item.id}`}
+                  style={{ color: 'inherit', textDecoration: 'none' }}
+                >
+                  {item.title}
+                </Link>
               </h3>
 
               {(item.growth || item.startedAt) && (
@@ -305,18 +313,27 @@ export function TrendsExplorer({ items }: { items: PublicTrendItem[] }) {
                 </div>
               )}
 
-              {/* Direct Internal CTA */}
-              {item.relatedLink && (
-                <div style={{ marginTop: 'auto', paddingTop: 8 }}>
-                  <Link
-                    href={item.relatedLink}
-                    className="btn btn-primary btn-sm"
+              {/* Dedicated Trend Page + Original Source Links */}
+              <div style={{ marginTop: 'auto', paddingTop: 8, display: 'flex', flexDirection: 'column', gap: 8 }}>
+                <Link
+                  href={`/trends/${item.slug || item.id}`}
+                  className="btn btn-primary btn-sm"
+                  style={{ width: '100%', justifyContent: 'center' }}
+                >
+                  View Trend Details →
+                </Link>
+                {item.sourceUrl && (
+                  <a
+                    href={item.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-secondary btn-sm"
                     style={{ width: '100%', justifyContent: 'center' }}
                   >
-                    {item.relatedLabel || 'Read More →'}
-                  </Link>
-                </div>
-              )}
+                    {item.sourceName ? `Source: ${item.sourceName} ↗` : 'Original Source ↗'}
+                  </a>
+                )}
+              </div>
             </article>
           ))}
         </div>
