@@ -105,7 +105,7 @@ export async function POST(req: Request) {
     // ---- INTERNATIONAL: WISE / SKYDO / PAYONEER ----
     if (method === 'wise' || method === 'skydo' || method === 'payoneer') {
       const provider = INTERNATIONAL_PROVIDERS[method];
-      const paymentEmail = process.env[provider.envKey] || 'support@naaztechsolutions.in';
+      const paymentEmail = process.env[provider.envKey] || 'quasim@naaztechsolutions.in';
       const order = await prisma.digitalOrder.create({
         data: {
           productId: product.id,

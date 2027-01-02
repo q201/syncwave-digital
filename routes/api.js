@@ -33,7 +33,7 @@ function writeJson(filePath, data) {
 
 // Admin Auth Constants
 const ADMIN_CREDENTIALS = {
-  email: process.env.ADMIN_EMAIL || 'admin@naaztechsolutions.in',
+  email: process.env.ADMIN_EMAIL || 'quasim@naaztechsolutions.in',
   password: process.env.ADMIN_PASSWORD || 'admin123'
 };
 const ADMIN_TOKEN = 'naaztech_admin_secret_token_2026';

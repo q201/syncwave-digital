@@ -169,7 +169,7 @@ export function DigitalOrderForm({
           amountLabel: info.amountUsd ? `$${info.amountUsd} USD` : `₹${info.amountInr}`,
           providerLabel: info.providerLabel || matched?.label || info.mode,
           providerIcon: matched?.icon || '🏦',
-          paymentEmail: info.paymentEmail || 'support@naaztechsolutions.in',
+          paymentEmail: info.paymentEmail || 'quasim@naaztechsolutions.in',
         });
         return;
       }
@@ -442,7 +442,7 @@ export function DigitalOrderForm({
             My Downloads
           </a>
         </div>
-        <div>✓ Support: support@naaztechsolutions.in</div>
+        <div>✓ Support: quasim@naaztechsolutions.in</div>
       </div>
     </div>
   );

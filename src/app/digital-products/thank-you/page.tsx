@@ -46,7 +46,7 @@ export default async function DigitalProductThankYouPage({
             </h1>
             <p style={{ color: 'var(--color-text-muted)', marginBottom: 20 }}>
               We couldn&apos;t locate this order receipt. If you completed a payment, check your
-              email or contact support@naaztechsolutions.in.
+              email or contact quasim@naaztechsolutions.in.
             </p>
             <Link href="/digital-products" className="btn btn-primary">
               Back to Digital Products

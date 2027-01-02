@@ -62,7 +62,7 @@ async function main() {
   console.log('Seeding NaazTech Solutions PostgreSQL database...');
 
   // 1. Admin account
-  const adminEmail = process.env.ADMIN_EMAIL || 'admin@naaztechsolutions.in';
+  const adminEmail = process.env.ADMIN_EMAIL || 'quasim@naaztechsolutions.in';
   const adminPassword = process.env.ADMIN_PASSWORD || 'admin123';
   const adminHash = await bcrypt.hash(adminPassword, 12);
 

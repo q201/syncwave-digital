@@ -33,7 +33,7 @@ export async function GET(
         {
           success: false,
           message:
-            'Download limit reached for this link. Email support@naaztechsolutions.in for a reset.',
+            'Download limit reached for this link. Email quasim@naaztechsolutions.in for a reset.',
         },
         { status: 403 }
       );

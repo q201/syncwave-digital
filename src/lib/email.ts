@@ -1,5 +1,5 @@
-const ADMIN_ALERT_EMAIL = process.env.ADMIN_ALERT_EMAIL || 'support@naaztechsolutions.in';
-const EMAIL_FROM = process.env.EMAIL_FROM || 'NaazTech Solutions <noreply@naaztechsolutions.in>';
+const ADMIN_ALERT_EMAIL = process.env.ADMIN_ALERT_EMAIL || 'quasim@naaztechsolutions.in';
+const EMAIL_FROM = process.env.EMAIL_FROM || 'NaazTech Solutions <quasim@naaztechsolutions.in>';
 
 interface EmailPayload {
   to: string;
@@ -97,7 +97,7 @@ export async function notifyDigitalOrderPaid({
           </p>
           <p style="font-size:13px;color:#64748b">
             <strong>Order ID:</strong> <code>${orderId}</code><br/>
-            This personal download link is valid for up to 5 downloads. If you need help, reply or email support@naaztechsolutions.in.
+            This personal download link is valid for up to 5 downloads. If you need help, reply or email quasim@naaztechsolutions.in.
           </p>
           <p style="font-size:13px;color:#64748b">— NaazTech Solutions Team</p>
         </div>

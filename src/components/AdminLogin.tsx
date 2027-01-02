@@ -92,7 +92,7 @@ export function AdminLogin({
               className="admin-login-input"
               required
               autoComplete="email"
-              placeholder="admin@naaztechsolutions.in"
+              placeholder="quasim@naaztechsolutions.in"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
             />

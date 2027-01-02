@@ -137,8 +137,8 @@ export default function PrivacyPolicyPage() {
             <p style={{ margin: 0 }}>
               You may request access to, correction of, or deletion of your personal data and
               account at any time by emailing{' '}
-              <a href="mailto:support@naaztechsolutions.in" style={{ color: 'var(--color-accent)' }}>
-                support@naaztechsolutions.in
+              <a href="mailto:quasim@naaztechsolutions.in" style={{ color: 'var(--color-accent)' }}>
+                quasim@naaztechsolutions.in
               </a>
               . We will respond within a reasonable timeframe (typically within 7 business days).
             </p>
@@ -154,8 +154,8 @@ export default function PrivacyPolicyPage() {
               <strong>NaazTech Solutions</strong>
               <br />
               Email:{' '}
-              <a href="mailto:support@naaztechsolutions.in" style={{ color: 'var(--color-accent)' }}>
-                support@naaztechsolutions.in
+              <a href="mailto:quasim@naaztechsolutions.in" style={{ color: 'var(--color-accent)' }}>
+                quasim@naaztechsolutions.in
               </a>
               <br />
               Phone: +91 8439526972

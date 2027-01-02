@@ -106,8 +106,8 @@ export default function TermsOfServicePage() {
               digital product sales are generally <strong>non-refundable</strong> once the download
               link has been accessed. If you experience a technical issue, duplicate charge, or
               accidental order before downloading, please email{' '}
-              <a href="mailto:support@naaztechsolutions.in" style={{ color: 'var(--color-accent)' }}>
-                support@naaztechsolutions.in
+              <a href="mailto:quasim@naaztechsolutions.in" style={{ color: 'var(--color-accent)' }}>
+                quasim@naaztechsolutions.in
               </a>{' '}
               within 7 days so we can assist or issue a resolution.
             </p>
@@ -156,8 +156,8 @@ export default function TermsOfServicePage() {
               <strong>NaazTech Solutions</strong>
               <br />
               Email:{' '}
-              <a href="mailto:support@naaztechsolutions.in" style={{ color: 'var(--color-accent)' }}>
-                support@naaztechsolutions.in
+              <a href="mailto:quasim@naaztechsolutions.in" style={{ color: 'var(--color-accent)' }}>
+                quasim@naaztechsolutions.in
               </a>
               <br />
               Phone: +91 8439526972
